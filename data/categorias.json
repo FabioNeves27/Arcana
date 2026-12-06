@@ -1,0 +1,13 @@
+[
+  {"id":"bestiario","numero":"01","nome":"Bestiário","descricao":"Criaturas que caminham entre o instinto e o mito.","simbolo":"♧","cor":"vermelho"},
+  {"id":"guardioes","numero":"02","nome":"Guardiões","descricao":"Vigias de portais, ruínas e pactos antigos.","simbolo":"♜","cor":"prata"},
+  {"id":"dragoes","numero":"03","nome":"Dragões","descricao":"Serpentes ancestrais de fogo, céu e memória.","simbolo":"♢","cor":"ouro"},
+  {"id":"cristais","numero":"04","nome":"Cristais e pedras","descricao":"A memória mineral da terra em formas precisas.","simbolo":"◇","cor":"azul"},
+  {"id":"ervas","numero":"05","nome":"Ervas e plantas","descricao":"Botânica secreta, raízes e remédios do limiar.","simbolo":"❧","cor":"verde"},
+  {"id":"simbolos","numero":"06","nome":"Símbolos e runas","descricao":"Marcas que abrem portas sem precisar de chaves.","simbolo":"◉","cor":"vermelho"},
+  {"id":"entidades","numero":"07","nome":"Entidades e seres espirituais","descricao":"Presenças que não pertencem inteiramente a este mundo.","simbolo":"☽","cor":"prata"},
+  {"id":"mitologia","numero":"08","nome":"Mitologia e divindades","descricao":"Deuses, heróis e histórias que sobreviveram ao tempo.","simbolo":"♆","cor":"ouro"},
+  {"id":"elementais","numero":"09","nome":"Elementais","descricao":"Forças vivas de fogo, água, terra, ar e éter.","simbolo":"✦","cor":"azul"},
+  {"id":"arquetipos","numero":"10","nome":"Arquétipos","descricao":"Imagens profundas que retornam em todos os tempos.","simbolo":"✧","cor":"vermelho"},
+  {"id":"lendarias","numero":"11","nome":"Criaturas lendárias","descricao":"Relatos que recusaram desaparecer.","simbolo":"♞","cor":"prata"}
+]

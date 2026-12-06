@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ARCANA — um grimório digital de símbolos, mitologia e mistérios.">
+  <title>ARCANA — Grimório Digital</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="home">
+  <div class="site-noise" aria-hidden="true"></div>
+  <header class="site-header" id="top">
+    <a class="brand" href="index.html" aria-label="ARCANA, página inicial"><span class="brand-mark">✦</span><span>ARCANA</span></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">Menu <span>☰</span></button>
+    <nav id="main-nav" class="main-nav" aria-label="Navegação principal">
+      <a class="active" href="index.html">Início</a><a href="catalogo.html">Grimório</a><a href="carta.html">Carta do Dia</a><a href="historico.html">Histórico</a><a class="nav-muted" href="favoritos.html">Favoritos <small id="favorite-nav-count"></small></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-shell">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> O grimório está aberto</p>
+        <h1>Há mistérios que<br><em>esperam por nome.</em></h1>
+        <p class="hero-lead">ARCANA é um atlas vivo de símbolos, mitologia e criaturas que habitam o limiar entre o conhecido e o impossível.</p>
+        <div class="hero-actions"><a class="button button-primary" href="carta.html">Revelar a carta do dia <span>↗</span></a><a class="text-link" href="catalogo.html">Explorar o grimório <span>→</span></a></div>
+      </div>
+      <div class="hero-orbit" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="moon-seal"><span>☾</span><small>ARCANA<br>MMXXIV</small></div><span class="star star-a">✦</span><span class="star star-b">✧</span><span class="star star-c">·</span></div>
+      <div class="hero-annotation">VOL. I <span>/</span> THE UNKNOWN</div>
+    </section>
+
+    <section class="daily-feature section-shell">
+      <div class="section-heading"><div><p class="eyebrow">Ritual diário</p><h2>A carta do dia</h2></div><a class="text-link" href="carta.html">Ver detalhes <span>→</span></a></div>
+      <div id="daily-card-home" class="daily-card-wrap" data-daily-card></div>
+    </section>
+
+    <section class="categories section-shell">
+      <div class="section-heading"><div><p class="eyebrow">Índice do conhecimento</p><h2>Portas de entrada</h2></div><span class="section-count">01 — 04</span></div>
+      <div class="category-grid" id="category-grid"></div>
+    </section>
+
+    <section class="discoveries section-shell">
+      <div class="discoveries-intro"><p class="eyebrow">Anotações recentes</p><h2>Descobertas<br><em>do limiar</em></h2><p>Fragmentos, correspondências e presságios reunidos para quem sabe que toda pergunta é também uma passagem.</p><a class="text-link" href="catalogo.html">Abrir o índice <span>→</span></a></div>
+      <div class="discovery-list"><article class="discovery-item"><span class="discovery-number">01</span><div><p class="meta">Símbolos · estudo I</p><h3>O olho que observa de volta</h3><p>Sobre proteção, percepção e o poder de atravessar o véu.</p></div><span class="discovery-arrow">↗</span></article><article class="discovery-item"><span class="discovery-number">02</span><div><p class="meta">Cristais · arquivo I</p><h3>Pedras que guardam memória</h3><p>Uma introdução às geometrias silenciosas da matéria.</p></div><span class="discovery-arrow">↗</span></article><article class="discovery-item"><span class="discovery-number">03</span><div><p class="meta">Mitologia · registro I</p><h3>Guardiões do caminho</h3><p>As criaturas que vigiam as portas entre os mundos.</p></div><span class="discovery-arrow">↗</span></article></div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="footer-brand"><span class="brand-mark">✦</span><strong>ARCANA</strong><p>Um grimório digital para o que não<br>cabe em uma única explicação.</p></div><div class="footer-links"><div><p class="meta">Navegar</p><a href="catalogo.html">Grimório</a><a href="carta.html">Carta do Dia</a><a href="historico.html">Histórico</a></div><div><p class="meta">Sobre</p><a href="favoritos.html">Favoritos</a><a href="README.md">Documentação</a></div></div><div class="footer-bottom"><span>© 2024 ARCANA / EDIÇÃO ABERTA</span><a href="#top">Voltar ao alto ↑</a></div></footer>
+  <script src="js/main.js"></script><script src="js/carta-do-dia.js"></script>
+</body>
+</html>
